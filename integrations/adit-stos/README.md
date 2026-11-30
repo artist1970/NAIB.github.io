@@ -1,6 +1,6 @@
 # NAIB Public Front · ADIT / ADIT-STOS Boundary
 
-This public repository does not connect directly to STOS authority and does not embed protected NOEMA runtime code.
+This public repository does not connect directly to STOS authority and does not embed protected governance runtime code.
 
 The public role is intentionally narrow:
 
@@ -13,7 +13,7 @@ canonical public Administrator identity
   |
   | governed request / proposal
   v
-NOEMA protected administrative intelligence runtime
+protected administrative intelligence runtime
   |
   v
 ADIT / ADIT-STOS
@@ -37,4 +37,4 @@ consequential authority
 - The public front must not connect directly to the normal STOS Gateway or bypass ADIT-STOS / STOS policy.
 - Human authority remains final.
 
-The protected runtime contract is maintained separately in `artist1970/noema-ai.github.io`.
+The protected runtime contract is maintained separately in private governance documentation.
