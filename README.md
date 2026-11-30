@@ -7,13 +7,13 @@ This repository contains NAIB's public identity and presentation surface. It is 
 ## Role Separation
 
 - **NAIB.github.io** — canonical public Administrator identity and presentation.
-- **NOEMA / noema-ai.github.io** — protected administrative intelligence runtime behind NAIB.
-- **CORE/NAIBCore** — private canonical identity and governance source.
+- **Protected governance runtime** — private administrative intelligence behind NAIB.
+- **Private governance core** — canonical identity and governance source.
 - **STOSCore** — specialist-family routing and coordination.
 - **ADIT / ADIT-STOS** — cognition, continuity, provenance, capability mediation, and proposal handling.
 - **STOS trust spine** — consequential authority.
 
-NAIB may ask for governed capabilities, specialist support, research, or prepared next steps. NAIB does not become NOEMA, STOSCore, or STOS authority by doing so.
+NAIB may ask for governed capabilities, specialist support, research, or prepared next steps. NAIB does not gain private governance or STOS authority by doing so.
 
 ## What NAIB May Do
 
@@ -79,7 +79,7 @@ NAIB can participate in the sovereign proposal path without gaining execution au
 NAIB public request
       |
       v
-protected NOEMA runtime
+protected governance runtime
       |
       v
 ADIT / ADIT-STOS
